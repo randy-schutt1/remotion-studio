@@ -17,6 +17,7 @@ Practical implication for Remotion: implement scene versions as separate `<Compo
 
 - `Skill/` holds the original antigravity-protocol skill source (canonical install lives in `~/projects/forge/claude-skills/antigravity-protocol/`). Not app code.
 - `Resources/` is creative direction, not app code. Both are safe to keep out of builds.
+- `hyperframes/` is a **gitignored symlink** to `../video-studio/hyperframes` (the shared HeyGen HyperFrames clone). Don't replace it with a real directory, and don't move the target — video-studio's `setup.sh`/`SKILL.md` depend on it living there. HyperFrames (HTML/GSAP) and Remotion (React) are alternative rendering engines; pick per composition.
 
 ## Workspace wiring
 
