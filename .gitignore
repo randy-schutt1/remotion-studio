@@ -43,3 +43,6 @@ build
 /video-use
 # symlinks to brand kit (Hermes/brand doc + Marketing/Brand assets)
 /Brand
+
+# reference stills pulled from creators' Instagram accounts (local reference only, not redistributed)
+/docs/creator-references/*.jpg
