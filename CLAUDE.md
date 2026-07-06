@@ -13,6 +13,13 @@ The docs in [`Resources/`](./Resources) are **mandatory creative direction** for
 
 Practical implication for Remotion: implement scene versions as separate `<Composition>` entries (e.g. `Scene2V2-TheWorkflowProblem`) so old versions stay renderable side-by-side.
 
+## Brand kit — `Brand/` (gitignored symlinks)
+
+- [`Brand/BrightWave_AI_Brand_Operating_Document.md`](./Brand/BrightWave_AI_Brand_Operating_Document.md) → `~/projects/Hermes/brand/` (Hermes depends on that location — don't move the target). This is the **brand voice + messaging source of truth**: audience, offers, tone, non-negotiables (no invented metrics/testimonials, no hype, halal and trust-building).
+- `Brand/assets/` → `~/projects/Marketing/Brand/` — BrightWave phoenix mascot/logo PNGs (teal/navy/gold).
+
+**Style precedence for BrightWave content:** the brand's visual identity (BrightWave Turquoise `#00C0AD`, Deep Navy `#071C2C`, restrained gold; Sora/Manrope headings, Inter/DM Sans body) **overrides** the Chronixel accent palette and Poppins fonts from `Resources/`. Chronixel's scene *philosophy* still applies (dark cinematic backgrounds ≈ Deep Navy, glass UI, minimal text, visualize-the-meaning, versioning rules). For non-BrightWave/personal videos, full Chronixel style applies as written.
+
 ## Project layout notes
 
 - `Skill/` holds the original antigravity-protocol skill source (canonical install lives in `~/projects/forge/claude-skills/antigravity-protocol/`). Not app code.

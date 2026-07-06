@@ -41,3 +41,5 @@ build
 /hyperframes
 # symlink to shared video-use clone in apps/video-studio
 /video-use
+# symlinks to brand kit (Hermes/brand doc + Marketing/Brand assets)
+/Brand
