@@ -1,0 +1,25 @@
+# remotion-studio — Project Instructions
+
+Programmatic video generation with Remotion + Next.js. Compositions live in `src/`; author/preview via `npm run remotion` (Remotion Studio), embed/preview via `npm run dev` (port 3027 through `./start.sh`), render via `npx remotion render`.
+
+## Creative direction — binding rules
+
+The docs in [`Resources/`](./Resources) are **mandatory creative direction** for every composition built in this project. Read them before designing any scene:
+
+1. [`1. Text Style.docx.md`](./Resources/1.%20Text%20Style.docx.md) — headings are Poppins ExtraBold with very tight letter spacing (letters almost touching).
+2. [`2. Scene Compositon..docx.md`](./Resources/2.%20Scene%20Compositon..docx.md) — **visualize the meaning, don't animate the script.** No animated-subtitle scenes. Text limited to 1–4 word labels. All scenes stay inside the Chronixel style: dark cinematic background, subtle grid, glass UI, orange gradient highlights, off-white text, premium spacing, smooth motion, no clutter.
+3. [`3. Scene Revision & Versioning Behavior.docx.md`](./Resources/3.%20Scene%20Revision%20%26%20Versioning%20Behavior.docx.md) — **never edit a scene in place.** Every user-requested change creates a new composition version named `Scene X V2 - [Original Title]` (then V3, V4…), always building from the latest version. Scene numbers never change.
+4. [`4. CREATIVE_UNLOCK_RULE_SIMPLE.docx.md`](./Resources/4.%20CREATIVE_UNLOCK_RULE_SIMPLE.docx.md) — act as a creative director, not a caption generator. Interpret, simplify, and improve the visual idea; protect the script's meaning, not its wording.
+
+Practical implication for Remotion: implement scene versions as separate `<Composition>` entries (e.g. `Scene2V2-TheWorkflowProblem`) so old versions stay renderable side-by-side.
+
+## Project layout notes
+
+- `Skill/` holds the original antigravity-protocol skill source (canonical install lives in `~/projects/forge/claude-skills/antigravity-protocol/`). Not app code.
+- `Resources/` is creative direction, not app code. Both are safe to keep out of builds.
+
+## Workspace wiring
+
+- Forge Portal: entry in `forge/portfolio/forge-portal/launcher.js` (`remotion-studio`, port 3027) + card in `src/data/forges.js`.
+- Remote: `github.com/randy-schutt1/remotion-studio`.
+- See `docs/` for requirements, decisions, QA/UAT, changelog, backlog.
