@@ -39,3 +39,5 @@ out/
 build
 # symlink to shared HyperFrames clone in apps/video-studio
 /hyperframes
+# symlink to shared video-use clone in apps/video-studio
+/video-use
