@@ -1,3 +1,23 @@
+# Remotion Studio
+
+General-purpose, reusable [Remotion](https://remotion.dev) project for programmatic video generation — usable from anywhere in the workspace (this repo, personal-os, etc.), not scoped to a single client.
+
+**Not to be confused with [`apps/video-studio`](../video-studio)**, which edits *existing* footage conversationally (Python/HyperFrames). This project *generates* new video from React/TypeScript code.
+
+## Docs
+See [`docs/`](./docs) for requirements, design brief, decision log, QA checklist, UAT plan, changelog, release notes, and backlog.
+
+## Run locally (Forge Portal)
+```
+./start.sh          # dev server on port 3027
+./start.sh prod     # production build + start
+```
+
+## Security
+No API keys are required for local dev/render. `.env.example` documents optional AWS credentials for Remotion Lambda cloud rendering — never commit a real `.env`.
+
+---
+
 <img src="https://github.com/remotion-dev/template-next/assets/1629785/9092db5f-7c0c-4d38-97c4-5f5a61f5cc098" />
 <br/>
 <br/>
